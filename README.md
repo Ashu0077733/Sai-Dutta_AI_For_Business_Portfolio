@@ -27,8 +27,7 @@ Generative AI was used as a learning and support tool throughout these projects.
 
 ## Projects Completed in This Course
 
-**Project 1:** Chapter 1 - Machine Learning Review<br> <li> https://colab.research.google.com/github/ageron/handson-ml3/blob/main/02_end_to_end_machine_learning_project.ipynb <li>
-
+**Project 1:** Chapter 1 - Machine Learning Review<br>
 
 **Project 2:** Chapter 3 - Classification<br>
 
