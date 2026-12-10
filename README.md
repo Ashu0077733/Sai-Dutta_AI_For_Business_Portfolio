@@ -43,4 +43,4 @@ Generative AI was used as a learning and support tool throughout these projects.
 
 ## Link to the Project Notebooks
 
-[Link to Projects on Google Drive](https://drive.google.com/open?id=1uOYRCMJYQL2rCAQ0MUC7TEQ3nQTCfBx6&usp=drive_copy)
+[Link to Projects on Google Drive](https://drive.google.com/drive/folders/1uOYRCMJYQL2rCAQ0MUC7TEQ3nQTCfBx6?usp=sharing)
